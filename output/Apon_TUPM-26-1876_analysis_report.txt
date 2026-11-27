@@ -1,0 +1,19 @@
+SECOM NUMERICAL DATA ANALYSIS
+Student: Apon
+Student ID: TUPM-26-1876
+Random Seed: 261876
+Verification Value: 126
+Sample Size: 230
+Assigned Features: Feature_558,Feature_550,Feature_582,Feature_066,Feature_155
+Pass Records: 204
+Fail Records: 26
+Sample Failure: 11.30%
+Highest-SD Feature: Feature_066
+Highest Sample SD: 13.1246
+Verification: PASSED
+
+Interpretation Notes:
+- Median imputation supports descriptive analysis.
+- Raw variability does not imply feature importance.
+- Group differences do not establish failure causes.
+- Sample failure percentage is not prediction accuracy.
